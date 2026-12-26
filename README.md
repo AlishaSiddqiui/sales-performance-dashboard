@@ -1,8 +1,9 @@
 # Sales Performance Dashboard
 
-A one-page web dashboard of electronics store sales and profit, 2022 to 2024.
 
 ![Dashboard](dashboard.png)
+A one-page web dashboard of electronics store sales and profit, 2022 to 2024.
+
 
 ## Key figures
 - Total sales: 10.67M
